@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Designer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #b7ff00;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav ul li {
+  cursor: pointer;
+}
+
+nav ul li:hover {
+  color: #b7ff00;
+}
+
+/* BUTTON */
+.btn {
+  background: #b7ff00;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* onmouseover effect */
+.btn:hover {
+  background: white;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+}
+
+.left {
+  max-width: 50%;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #aaa;
+}
+
+.title {
+  font-size: 60px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+/* RIGHT IMAGE */
+.right img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+/* BACKGROUND SHAPE */
+.bg-circle {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #333 10%, transparent 60%);
+  top: 150px;
+  left: 300px;
+  z-index: -1;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Tornado</div>
+
+  <ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Works</li>
+    <li>Services</li>
+    <li>Blog</li>
+    <li>Contact</li>
+  </ul>
+
+  <button class="btn" id="talkBtn">Let's Talk</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="left">
+    <p class="subtitle">Currently available for freelance worldwide</p>
+    <h1 class="title">Creative Visual Designer</h1>
+  </div>
+
+  <div class="right">
+    <img src="https://via.placeholder.com/350x450" alt="person">
+  </div>
+</section>
+
+<div class="bg-circle"></div>
+
+<!-- JAVASCRIPT -->
+<script>
+// Using onmouseover with JS
+const btn = document.getElementById("talkBtn");
+
+btn.onmouseover = function() {
+  btn.style.backgroundColor = "white";
+};
+
+btn.onmouseout = function() {
+  btn.style.backgroundColor = "#b7ff00";
+};
+
+// Optional click alert
+btn.onclick = function() {
+  alert("Let's start a project!");
+};
+</script>
+
+</body>
+</html>
